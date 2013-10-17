@@ -6,4 +6,6 @@ Wiki page to supplement [site resources](https://github.com/avdi/ppwm/blob/maste
 
 ### Tools
 
+- [Pair Programming Bot](http://pairprogrammingbot.com/index.html)
+
 ### Sharing the (commit) credit
