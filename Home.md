@@ -1,1 +1,3 @@
-Welcome to the ppwm wiki!
+See [all pages](wiki/_pages)
+
+## [Resources](wiki/Resources)
