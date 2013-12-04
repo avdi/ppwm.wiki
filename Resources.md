@@ -5,6 +5,7 @@ Wiki page to supplement [site resources](https://github.com/avdi/ppwm/blob/maste
 ### Guides & Talks
 
 * [Pairing Setup wiki page](wiki/PairingSetups)
+* [Tmux pairing on your box](http://iamvery.com/2013/11/16/tmux-pairing-anywhere-on-your-box.html)
 
 ### Tools
 
