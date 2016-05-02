@@ -11,6 +11,7 @@ Wiki page to supplement [site resources](https://github.com/avdi/ppwm/blob/maste
 
 - [Pair Programming Bot](http://pairprogrammingbot.com/index.html) - Asks you the questions your pair should be asking.
 - [Choose Tmux over Screen](http://cinchrb.org/posts/2010/10/why_you_should_try_tmux_instead_of_screen/)
+- [Find people willing to pair in your Slack team](https://github.com/techieshark/slack-pair)
 
 ### Sharing the (commit) credit
 
