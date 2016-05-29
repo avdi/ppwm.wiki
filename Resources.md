@@ -17,5 +17,6 @@ Wiki page to supplement [site resources](https://github.com/avdi/ppwm/blob/maste
 
 ### Machine Setup
 
+- [How to Build the Ultimate Remote Pair Programming Environment](http://6ftdan.com/allyourdev/2016/05/29/how-to-build-the-ultimate-remote-pair-programming-environment/)
 - [All-in-one script w/github auth and tmux](https://gist.github.com/marksim/5785406)
 - [Step-by-step Setting up a pair account on a *nix box, i.e. don't let your pair pwn you](https://gist.github.com/rjackson/5396105)
